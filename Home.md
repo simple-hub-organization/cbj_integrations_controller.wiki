@@ -6,4 +6,4 @@ The hub can control smart devices.
 The app can work without the hub and communicate with smart devices but with less functionality.
 
 
-![Screenshot_20231209_213858](https://github.com/CyBear-Jinni/cbj_integrations_controller/assets/9304740/98fb9003-07db-4977-acc4-31c20e93ea0b)
+![image](https://github.com/CyBear-Jinni/cbj_integrations_controller/assets/9304740/7c8cbebe-69ac-4b4f-a1b7-8ff25b1cfddd)
