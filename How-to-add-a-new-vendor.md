@@ -37,3 +37,4 @@ class GoogleConnectorConjecture extends VendorConnectorConjectureService {
       GoogleHelpers.addDiscoveredDevice(entity);
 }
 ```
+3. Call your class in `VendorsConnectorConjecture` under `_singletonConstructor`
